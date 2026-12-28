@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "demo-pet",
+      "updatedAt": "2026-12-26T16:48:08.000Z",
+      "files": [
+        {
+          "path": "items/demo-pet/market.json",
+          "size": 673,
+          "sha256": "c4171ecb94c33687abf802f144f0fc42c1772bbb49d348dbf2066b29bd0a6265"
+        },
+        {
+          "path": "items/demo-pet/package/assets/dragLeft.png",
+          "size": 637007,
+          "sha256": "a056b32454628e6d5074f8e6e572a1dae0a83a47f4e2389c3c7a08af0c7fa013"
+        },
+        {
+          "path": "items/demo-pet/package/assets/dragRight.png",
+          "size": 554210,
+          "sha256": "b4ac4cc89c0004a1f311d5db37ed9b05b918bcd1238c94e87b5bb19fd1f72748"
+        },
+        {
+          "path": "items/demo-pet/package/assets/failed.png",
+          "size": 599985,
+          "sha256": "b326720a6f54ad2433fba72f8d1fc1942f22e0c366b9f29ea0ea3317fd64aeae"
+        },
+        {
+          "path": "items/demo-pet/package/assets/gaze.png",
+          "size": 114168,
+          "sha256": "00e568d269c5360e270c137a5517796fb713565b0753e320f95ed9585b37d988"
+        },
+        {
+          "path": "items/demo-pet/package/assets/greet.png",
+          "size": 544877,
+          "sha256": "1e751e225d086d089841e70abe9dec130d2e4642c755542eb43cfd565a6701f0"
+        },
+        {
+          "path": "items/demo-pet/package/assets/idle.png",
+          "size": 374804,
+          "sha256": "a20e8067aedf58112a4f51c2f1212254ab62c7b9d0e677950dcd38ef28b7b12b"
+        },
+        {
+          "path": "items/demo-pet/package/assets/review.png",
+          "size": 743843,
+          "sha256": "79c7104304b4bfca2c46928874860510e38d89ab446cd4ff154ca8016d018810"
+        },
+        {
+          "path": "items/demo-pet/package/assets/sleeping.png",
+          "size": 1296373,
+          "sha256": "ebe661b720b18faafadcc3e53e8de06f50ccbc761c847afb5453d464bc288a02"
+        },
+        {
+          "path": "items/demo-pet/package/assets/waiting.png",
+          "size": 471799,
+          "sha256": "520d5665496d549926e0ad44238e9be031f5501642e022b044584f6eced921e9"
+        },
+        {
+          "path": "items/demo-pet/package/assets/working.png",
+          "size": 361080,
+          "sha256": "ee9d57d8bb2a270a555bdfb38822ceeb14d95de22e66759d8fe46da1af4025e0"
+        },
+        {
+          "path": "items/demo-pet/package/pet.json",
+          "size": 13442,
+          "sha256": "6d32df020a3bdc5b09a9982e1b4699dc336f2b0549abdf1691c13b5ff5a72cb7"
+        },
+        {
+          "path": "items/demo-pet/poster.png",
+          "size": 21759,
+          "sha256": "8179afb1e7ec14ef16a2ee16886d183a3c89642decf5a3f571a6989ed9600a86"
+        }
+      ]
+    }
+  ]
+}
